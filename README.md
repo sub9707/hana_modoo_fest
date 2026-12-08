@@ -173,11 +173,3 @@ npm run dev
 | `NEXT_PUBLIC_KAKAO_JS_KEY` | 오시는 길 지도 |
 | `BREVO_API_KEY`<br>`BREVO_SENDER_EMAIL`<br>`BREVO_SENDER_NAME` | 가입 인증 메일 |
 | `NEXT_PUBLIC_RECAPTCHA_SITE_KEY`<br>`RECAPTCHA_SECRET_KEY` | 봇 방지 |
-
-<br>
-
-## 9. 회고
-
-AI 페어 프로그래밍을 처음 도입한 프로젝트였습니다. 일정이 빠듯해 디자인 시안이 없는 페이지를 AI로 급하게 채웠고, 그 화면들이 그대로 들어간 점은 아쉽습니다.
-
-이후 프로젝트부터는 화면을 직접 설계하거나 요구사항을 더 구체적으로 주는 방식으로 바꿨습니다.
